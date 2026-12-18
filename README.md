@@ -1,6 +1,6 @@
 #  VibeFusion: Music Analytics & Recommendations Platform 🎧🎵
-👉[Click here to go to VibeFusion Website](https://vibefusion-fe.onrender.com/) ✨ 
-(To access the app while it's in development mode, please provide us with your Spotify account email. We'll manually add you to the system, as the app is currently not publicly accessible.)
+👉[Click here to go to VibeFusion Website](https://mobolajii.github.io/VibeFusion/) ✨ 
+The demo uses sample data and does not need a Spotify account.
 
 🎶 VibeFusion is a React-based music analytics and recommendation platform that connects to the Spotify API to provide users with detailed insights into their listening habits, smart music recommendations, and personalized DJ tools. The aim of VibeFusion is to provide a continuous insight into the users’ musical preferences, extending beyond the summary offered by Spotify Wrapped, data that is available to the user year round.
 
